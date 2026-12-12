@@ -68,3 +68,5 @@ tests/                         # python -m pytest -q
 ## License
 
 Code: MIT, see [LICENSE](LICENSE).
+
+**This project was vibe-coded with Claude. Any conceptual creativity remains that of author.**
